@@ -1,0 +1,7 @@
+D:\CNTT\HK2.2_2026\LTC#\generic\obj\Debug\generic.csproj.AssemblyReference.cache
+D:\CNTT\HK2.2_2026\LTC#\generic\obj\Debug\generic.csproj.CoreCompileInputs.cache
+D:\CNTT\HK2.2_2026\LTC#\generic\bin\Debug\generic.exe.config
+D:\CNTT\HK2.2_2026\LTC#\generic\bin\Debug\generic.exe
+D:\CNTT\HK2.2_2026\LTC#\generic\bin\Debug\generic.pdb
+D:\CNTT\HK2.2_2026\LTC#\generic\obj\Debug\generic.exe
+D:\CNTT\HK2.2_2026\LTC#\generic\obj\Debug\generic.pdb
